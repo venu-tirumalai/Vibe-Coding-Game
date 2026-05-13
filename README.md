@@ -107,14 +107,6 @@ OnePageGame/
 - No internet connection is required after the files are downloaded.
 - Refreshing the page restarts the current run.
 
-## Publishing Notes
-
-Before pushing this project to GitHub, update the following:
-
-- Replace the sample clone URL with your actual repository URL.
-- Add a license if you want others to reuse or modify the project.
-- Optionally add a screenshot or gameplay GIF to make the repository page stronger.
-
 ## License
 
 No license has been added yet. Choose a license such as MIT, Apache-2.0, or GPL if you want to define how others can use the project.
